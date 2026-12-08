@@ -10,7 +10,7 @@ RocketShip PMs need this handled: Juno reviews the past week's customer feedback
 
 | Surface | Specification |
 |---|---|
-| 01 Context | #Juno can see Slack Threads, and Notion Docs. For Slack, it only has access to #customer_feedback and #support. |
+| 01 Context | Juno can see Slack Threads, and Notion Docs. For Slack, it only has access to #customer_feedback and #support. |
 | 02 Tools | Each week Juno reviews customer feedback and escalations from Slack, Notion and the additional context documents that it is provided access… |
 | 03 Loop | Juno will attempt to retrieve information for the defined sources for 3 loops. |
 | 04 Memory | Juno recalls the information from the past 30 days of briefs so that it can identify what is a repeat escalation and what has been… |

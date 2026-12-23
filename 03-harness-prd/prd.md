@@ -45,7 +45,7 @@ Juno will attempt to retrieve information for the defined sources for 3 loops. I
 
 **Latency and cost target**
 
-Juno should target to analyze the information from it's defined sources and draft the weekly brief in under 1 minute. It should target no more than $5 in cost per brief generated.
+Juno should target to analyze the information from it's defined sources and draft the weekly brief in under 1 minute. The total annual budget for this project is $70,000 so monthly token costs should not exceed $5800. 
 
 ## 04 Memory · Data Requirements
 
